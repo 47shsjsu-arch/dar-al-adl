@@ -14,3 +14,6 @@ footer{background:#0c1722;color:#aeb8c1;padding:30px 7vw;display:flex;align-item
 
 /* Legal research and document analysis tools */
 .assistant-modes{display:flex;gap:8px;padding:10px 12px;background:#f7f5ef;border-bottom:1px solid #e8e4dc}.mode-button{flex:1;border:1px solid #ded8cb;background:white;color:#5b6670;padding:9px 7px;font:600 11px 'IBM Plex Sans Arabic';cursor:pointer}.mode-button.active{background:var(--navy);color:var(--gold2);border-color:var(--navy)}.document-form{padding:12px;display:grid;gap:10px;border-bottom:1px solid #e8e4dc;background:#fff}.document-form[hidden]{display:none}.upload-label{font-size:11px;color:#53616d}.document-form input[type=file]{width:100%;font:10px 'IBM Plex Sans Arabic';color:#6f7880}.document-form textarea{width:100%;resize:vertical;border:1px solid #e1ded7;padding:10px;font:11px 'IBM Plex Sans Arabic';outline:none}.document-form .btn{justify-self:start;padding:10px 14px}.document-form small{font-size:9px;line-height:1.7;color:#9a7650}.chat-input[hidden]{display:none}
+.chat-panel[hidden] {
+  display: none !important;
+}
